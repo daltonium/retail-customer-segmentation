@@ -1,0 +1,13 @@
+snapshot: "2011-12-01"
+lookback_days: null
+scaler: standard        # standard or robust
+k_min: 2
+k_max: 8
+seed: 42
+n_init: 20
+sample_size: 2000       # for the slow hierarchical clustering
+stability_repeats: 10
+subsample_frac: 0.8
+dbscan_enabled: true
+dbscan_eps: [0.3, 0.5, 0.8]
+dbscan_min_samples: [10, 20]
