@@ -1,0 +1,8 @@
+reason,rows,pct_of_raw
+outside_lookback,0,0.0
+on_or_after_snapshot,25525,4.71
+missing_customer_id,127216,23.48
+cancellation,8548,1.58
+nonpositive_quantity,0,0.0
+nonpositive_price,40,0.01
+kept,380580,70.23

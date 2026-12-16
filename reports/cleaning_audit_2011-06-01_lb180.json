@@ -1,0 +1,21 @@
+{
+  "snapshot": "2011-06-01",
+  "lookback_days": 180,
+  "raw_rows": 541909,
+  "clean_rows": 141508,
+  "eligible_customers": 2659,
+  "distinct_invoices": 7151,
+  "first_purchase": "2010-12-03 09:31:00",
+  "last_purchase": "2011-05-31 15:41:00",
+  "returns": {
+    "cancellation_lines": 3783,
+    "cancellation_value_gbp": -357898.95
+  },
+  "duplicates": {
+    "duplicate_lines": 1625,
+    "duplicate_value_gbp": 7868.8,
+    "duplicate_share_of_spend_pct": 0.243
+  },
+  "raw_exact_duplicate_lines": 5268,
+  "missing_description_rows": 1454
+}
