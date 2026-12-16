@@ -1,0 +1,6 @@
+customer_id,cluster_id,segment_name,centroid_distance,far_from_centroid,model_version
+d9b16220,2,Top Loyal Spenders,0.145,False,kmeans_k4_2011-12-01
+dc143fca,1,Lapsed One-Time Buyers,0.238,False,kmeans_k4_2011-12-01
+01b44ab5,3,Steady Mid-Value Regulars,0.099,False,kmeans_k4_2011-12-01
+46621727,0,Recent Light Buyers,0.135,False,kmeans_k4_2011-12-01
+7d9f1014,3,Steady Mid-Value Regulars,3.706,True,kmeans_k4_2011-12-01
