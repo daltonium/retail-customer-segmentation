@@ -1,0 +1,39 @@
+{
+  "customers": 4297,
+  "raw_skew": {
+    "recency_days": 1.21,
+    "frequency": 12.03,
+    "monetary_gbp": 20.11
+  },
+  "log_skew": {
+    "recency_days": -0.54,
+    "frequency": 1.23,
+    "monetary_gbp": 0.37
+  },
+  "scaled_stats": {
+    "standard": {
+      "max_abs": [
+        2.63,
+        5.9,
+        4.75
+      ],
+      "share_beyond_3": [
+        0.0,
+        0.0109,
+        0.0088
+      ]
+    },
+    "robust": {
+      "max_abs": [
+        1.77,
+        4.59,
+        3.63
+      ],
+      "share_beyond_3": [
+        0.0,
+        0.0042,
+        0.0016
+      ]
+    }
+  }
+}
