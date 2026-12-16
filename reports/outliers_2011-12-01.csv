@@ -1,0 +1,11 @@
+customer_id,segment,recency_days,frequency,monetary_gbp,centroid_distance
+950da4cb,Top Loyal Spenders,0,192,136846.14,5.09
+56e08184,Top Loyal Spenders,1,200,32649.46,4.51
+6ef9a93e,Top Loyal Spenders,7,70,268478.0,4.18
+c7b02441,Top Loyal Spenders,2,57,248171.76,3.99
+d4644a58,Top Loyal Spenders,1,120,38435.26,3.89
+33124976,Steady Mid-Value Regulars,316,1,77183.6,3.72
+1e53ea89,Top Loyal Spenders,0,55,117379.63,3.7
+beac891e,Top Loyal Spenders,1,45,192988.39,3.69
+626d15f0,Top Loyal Spenders,1,88,59591.83,3.69
+63f0ab5e,Top Loyal Spenders,2,93,54144.21,3.66

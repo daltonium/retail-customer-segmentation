@@ -1,0 +1,5 @@
+cluster_id,segment,customers,median_recency_days,median_frequency,median_monetary_gbp,median_aov_gbp,total_spend_gbp,pct_customers,pct_spend
+0,Recent Light Buyers,798,14.0,2.0,415.0,231.2,387633.1,18.6,4.6
+1,Lapsed One-Time Buyers,1650,174.0,1.0,305.7,228.8,601924.6,38.4,7.2
+2,Top Loyal Spenders,618,7.0,11.0,3864.9,372.3,5142955.9,14.4,61.3
+3,Steady Mid-Value Regulars,1231,45.0,4.0,1392.0,360.9,2260701.5,28.6,26.9
